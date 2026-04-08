@@ -92,12 +92,12 @@ Construir soluciones tecnológicas que:
 
 ## 📫 Contacto
 
-- GitHub: https://github.com/TU_USUARIO
-- LinkedIn: (agregar)
-- Email: (agregar)
+- GitHub: https://github.com/GajoPrograma
+- LinkedIn: www.linkedin.com/in/jose-saavedra-85418989
+- Email: ingelecjosesaavedra@gmail.com
 
 ---
 
 ## ⚡ Frase
 
-> “La tecnología no sirve si no transforma realidades.”
+> “La inteligencia consiste no solo en el conocimiento, sino también en la destreza de aplicar los conocimientos en la práctica”
